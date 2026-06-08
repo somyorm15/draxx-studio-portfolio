@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Sora:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Sora", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-black: #050505;
+  --color-brand-charcoal: #111111;
+  --color-brand-purple: #7B4DFF;
+  --color-brand-violet: #A855F7;
+  --color-brand-border: rgba(255, 255, 255, 0.1);
+  --color-brand-text-sec: #BDBDBD;
+
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-brand-black);
+    color: #ffffff;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--color-brand-black);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom glow backdrops and elements */
+.purple-glow-glow {
+  filter: drop-shadow(0 0 20px rgba(123, 77, 255, 0.3));
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #FFFFFF 30%, #A855F7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.purple-gradient {
+  background: linear-gradient(135deg, #7B4DFF 0%, #A855F7 100%);
+}
+
+.glassmorphism {
+  background: rgba(17, 17, 17, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glow-hover:hover {
+  box-shadow: 0 0 30px rgba(123, 77, 255, 0.25);
+  border-color: rgba(168, 85, 247, 0.4);
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7B4DFF;
+}
